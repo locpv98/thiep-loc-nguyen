@@ -46,7 +46,9 @@
     color: #8A1C2B;
     margin: 0 0 10px;
   }
-  h3::before { content: "◆"; color: #B08A4A; font-size: 10px; margin-right: 8px; vertical-align: 2px; }
+  h3 { display: flex; align-items: center; gap: 8px; }
+  h3 .ic { width: 26px; height: 26px; flex: none; border-radius: 50%; background: #F3E7D3; border: 1px solid #E2CDA8; display: inline-flex; align-items: center; justify-content: center; }
+  h3 .ic svg { width: 15px; height: 15px; fill: none; stroke: #B08A4A; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
   p { margin: 0; font-size: 14px; line-height: 1.5; }
   .note { font-size: 12px; color: #7A5A44; line-height: 1.45; }
   .row { display: flex; gap: 12px; padding: 5px 0; font-size: 14px; line-height: 1.5; }
@@ -99,7 +101,7 @@
     <div class="col">
 
     <div class="sec">
-      <h3>Địa điểm</h3>
+      <h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-7.2-7-12a7 7 0 0 1 14 0c0 4.8-7 12-7 12z"/><path d="M12 11.6s-2.6-1.6-2.6-3.3a1.4 1.4 0 0 1 2.6-.7 1.4 1.4 0 0 1 2.6.7c0 1.7-2.6 3.3-2.6 3.3z"/></svg></span>Địa điểm</h3>
       <div class="note">Nhà trai</div>
       <p>Thôn An Thanh, Xã Chí Minh, TP Hải Phòng</p>
       <p class="note" style="margin:2px 0 8px">Tìm trên Google Maps: "Bến đò An Lao"</p>
@@ -110,7 +112,7 @@
     </div>
 
     <div class="sec">
-      <h3>Lịch trình dự kiến</h3>
+      <h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>Lịch trình dự kiến</h3>
       <div class="row"><div class="time">13h30</div><div>Xe di chuyển từ Hà Nội về tư gia nhà trai</div></div>
         <div class="row"><div class="time">16h00</div><div>Đón khách</div></div>
       <div class="row"><div class="time">16h30 – 19h30</div><div>Tiệc cỗ<div class="note">Quý khách đến sau xin báo lại để sắp xếp</div></div></div>
@@ -120,7 +122,7 @@
     </div>
 
     <div class="sec">
-      <h3>Cà phê</h3>
+      <h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/><path d="M16 10h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 3.5c-.6.8.6 1.7 0 2.5M12 3.5c-.6.8.6 1.7 0 2.5"/></svg></span>Cà phê</h3>
       <div class="item"><span>Cafe TikTok</span><div class="side"><span class="note">cách nhà gái 1km</span><a class="map" href="https://maps.app.goo.gl/vHPJAJcYYdh3E7gX9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
       <div class="item"><span>Cafe Mơ</span><div class="side"><span class="note">cách nhà gái 1km</span><a class="map" href="https://maps.app.goo.gl/QqZz2iRnh9EpB99m7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
     </div>
@@ -129,7 +131,7 @@
     <div class="col">
 
     <div class="sec">
-      <h3>Di chuyển</h3>
+      <h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16V11l2-5h10l2 5v5"/><path d="M3.5 16h17v2.5h-17z"/><circle cx="7.5" cy="13.5" r=".6"/><circle cx="16.5" cy="13.5" r=".6"/><path d="M6 18.5V20M18 18.5V20"/></svg></span>Di chuyển</h3>
       <p style="margin-bottom:8px">Gia đình đã bố trí xe. Nếu Quý khách tự di chuyển, xin liên hệ:</p>
       <div class="note">Xe ghép Hà Nội – Hải Phòng</div>
       <div class="phones">
@@ -143,7 +145,7 @@
     </div>
 
     <div class="sec">
-      <h3>Lưu trú qua đêm</h3>
+      <h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6v13M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11.5" r="1.8"/></svg></span>Lưu trú qua đêm</h3>
       <div class="item"><div>H Seoul Hotel<div class="note">Cách cafe 200m</div></div><div class="side"><span class="tel">0972 686 685</span><a class="map" href="https://maps.app.goo.gl/VDJJwNYmod15TQQH6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
       <div class="item"><div>Nhà nghỉ Vạn Hoa<div class="note">Cách cafe 200m</div></div><div class="side"><span class="tel">0220 3740 888</span><a class="map" href="https://maps.app.goo.gl/p59D3GYPnCEMBPVWA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
       <div class="item"><div>Nhà nghỉ Sóng Biển<div class="note">Cách cafe 200m</div></div><div class="side"><span class="tel">0985 205 538</span><a class="map" href="https://maps.app.goo.gl/gdnzpv6AgjvxL5fM6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
@@ -152,7 +154,7 @@
     </div>
 
     <div class="sec">
-      <h3>Hát cho nhau nghe</h3>
+      <h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6"/></svg></span>Hát cho nhau nghe</h3>
       <div class="item"><div>Karaoke Thanh Tùng<div class="note">cách nhà gái 200m</div></div><div class="side"><span class="tel">0973 542 088</span><a class="map" href="https://maps.app.goo.gl/DTx2HqhxZ1dzfmRp7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
       <div class="item"><div>Karaoke Ngọc Lương<div class="note">cách nhà gái 3,6km</div></div><div class="side"><span class="tel">0896 678 789</span><a class="map" href="https://maps.app.goo.gl/34T8WVnZHqn13ZDK7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
     </div>
