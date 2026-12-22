@@ -54,6 +54,8 @@
   .row { display: flex; gap: 12px; padding: 5px 0; font-size: 14px; line-height: 1.5; }
   .time { min-width: 100px; font-weight: 500; color: #8A1C2B; }
   .tel { font-weight: 500; white-space: nowrap; }
+  a.tel { color: inherit; text-decoration: underline dotted #B08A4A; text-underline-offset: 3px; }
+  a.tel:hover { color: #8A1C2B; text-decoration-style: solid; }
   .phones { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; margin: 2px 0 10px; }
   .item { display: flex; justify-content: space-between; gap: 10px; padding: 6px 0; font-size: 14px; line-height: 1.45; }
   .gap { height: 12px; }
@@ -135,28 +137,28 @@
       <p style="margin-bottom:8px">Gia đình đã bố trí xe. Nếu Quý khách tự di chuyển, xin liên hệ:</p>
       <div class="note">Xe ghép Hà Nội – Hải Phòng</div>
       <div class="phones">
-        <span class="tel">0913 223 189</span>
-        <span class="tel">098 4888 580</span>
-        <span class="tel">0398 486 086</span>
-        <span class="tel">0962 272 565</span>
+        <a class="tel" href="tel:0913223189">0913 223 189</a>
+        <a class="tel" href="tel:0984888580">098 4888 580</a>
+        <a class="tel" href="tel:0398486086">0398 486 086</a>
+        <a class="tel" href="tel:0962272565">0962 272 565</a>
       </div>
       <div class="note">Taxi trong khu vực</div>
-      <p style="padding-bottom:12px">Đặt trực tiếp trên ứng dụng Xanh SM, hoặc gọi <span class="tel">036 2742 311</span>, hoặc gọi các số xe ghép ở trên</p>
+      <p style="padding-bottom:12px">Đặt trực tiếp trên ứng dụng Xanh SM, hoặc gọi <a class="tel" href="tel:0362742311">036 2742 311</a>, hoặc gọi các số xe ghép ở trên</p>
     </div>
 
     <div class="sec">
       <h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6v13M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11.5" r="1.8"/></svg></span>Lưu trú qua đêm</h3>
-      <div class="item"><div>H Seoul Hotel<div class="note">Cách cafe 200m</div></div><div class="side"><span class="tel">0972 686 685</span><a class="map" href="https://maps.app.goo.gl/VDJJwNYmod15TQQH6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
-      <div class="item"><div>Nhà nghỉ Vạn Hoa<div class="note">Cách cafe 200m</div></div><div class="side"><span class="tel">0220 3740 888</span><a class="map" href="https://maps.app.goo.gl/p59D3GYPnCEMBPVWA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
-      <div class="item"><div>Nhà nghỉ Sóng Biển<div class="note">Cách cafe 200m</div></div><div class="side"><span class="tel">0985 205 538</span><a class="map" href="https://maps.app.goo.gl/gdnzpv6AgjvxL5fM6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
-      <div class="item"><div>Nhà nghỉ Mai Về<div class="note">3,6km nhà gái</div></div><div class="side"><span class="tel">0987 318 806</span><a class="map" href="https://maps.app.goo.gl/13HnFYvtEmWxU4xJ7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
+      <div class="item"><div>H Seoul Hotel<div class="note">Cách cafe 200m</div></div><div class="side"><a class="tel" href="tel:0972686685">0972 686 685</a><a class="map" href="https://maps.app.goo.gl/VDJJwNYmod15TQQH6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
+      <div class="item"><div>Nhà nghỉ Vạn Hoa<div class="note">Cách cafe 200m</div></div><div class="side"><a class="tel" href="tel:02203740888">0220 3740 888</a><a class="map" href="https://maps.app.goo.gl/p59D3GYPnCEMBPVWA" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
+      <div class="item"><div>Nhà nghỉ Sóng Biển<div class="note">Cách cafe 200m</div></div><div class="side"><a class="tel" href="tel:0985205538">0985 205 538</a><a class="map" href="https://maps.app.goo.gl/gdnzpv6AgjvxL5fM6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
+      <div class="item"><div>Nhà nghỉ Mai Về<div class="note">3,6km nhà gái</div></div><div class="side"><a class="tel" href="tel:0987318806">0987 318 806</a><a class="map" href="https://maps.app.goo.gl/13HnFYvtEmWxU4xJ7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
       <div class="gap"></div>
     </div>
 
     <div class="sec">
       <h3><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M9 21h6"/></svg></span>Hát cho nhau nghe</h3>
-      <div class="item"><div>Karaoke Thanh Tùng<div class="note">cách nhà gái 200m</div></div><div class="side"><span class="tel">0973 542 088</span><a class="map" href="https://maps.app.goo.gl/DTx2HqhxZ1dzfmRp7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
-      <div class="item"><div>Karaoke Ngọc Lương<div class="note">cách nhà gái 3,6km</div></div><div class="side"><span class="tel">0896 678 789</span><a class="map" href="https://maps.app.goo.gl/34T8WVnZHqn13ZDK7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
+      <div class="item"><div>Karaoke Thanh Tùng<div class="note">cách nhà gái 200m</div></div><div class="side"><a class="tel" href="tel:0973542088">0973 542 088</a><a class="map" href="https://maps.app.goo.gl/DTx2HqhxZ1dzfmRp7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
+      <div class="item"><div>Karaoke Ngọc Lương<div class="note">cách nhà gái 3,6km</div></div><div class="side"><a class="tel" href="tel:0896678789">0896 678 789</a><a class="map" href="https://maps.app.goo.gl/34T8WVnZHqn13ZDK7" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Chỉ đường</a></div></div>
     </div>
 
     </div>
